@@ -1,2 +1,2 @@
 # Basic-Calculator-java
-A simple basic calculator built in Java using switch case.
+A simple basic calculator by  using html, css , javascript, pyhton  
